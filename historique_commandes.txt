@@ -1,0 +1,9 @@
+mkdir flask-docker-app
+cd flask-docker-app
+docker build -t tonnom-flask-app .
+docker images
+docker run -d -p 5000:5000 --name mon-flask tonnom-flask-app
+docker ps
+docker login
+docker tag tonnom-flask-app ton_username/tonnom-flask-app
+docker push ton_username/tonnom-flask-app
